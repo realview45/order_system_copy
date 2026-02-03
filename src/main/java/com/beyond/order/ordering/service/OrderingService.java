@@ -61,9 +61,9 @@ public class OrderingService {
                             .ordering(ordering).build();
             orderList.add(od);//cascade persist
         }
+        orderingRepository.save(ordering);
         String message = ordering.getId() + "번 주문이 들어왔습니다.";
         sseAlarmService.sendMessage(SseMessageDto.builder().sender(email).receiver("admin@naver.com").message(message).build());
-        orderingRepository.save(ordering);
         return ordering.getId();
     }
 
