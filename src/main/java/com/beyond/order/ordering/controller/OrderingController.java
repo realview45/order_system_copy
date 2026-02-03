@@ -1,5 +1,6 @@
 package com.beyond.order.ordering.controller;
 
+import com.beyond.order.common.service.SseAlarmService;
 import com.beyond.order.member.dtos.MemberCreateDto;
 import com.beyond.order.ordering.domain.Ordering;
 import com.beyond.order.ordering.dtos.OrderingCreateDto;
